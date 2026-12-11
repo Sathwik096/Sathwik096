@@ -16,7 +16,7 @@
 
 I'm an **AI & ML undergraduate at CBIT, Hyderabad** with hands-on experience building secure, scalable full-stack web applications. I'm drawn to **backend development** — designing database schemas, writing efficient queries, and implementing authentication and role-based access control systems.
 
-- 🔭 Currently pursuing **B.E. in AI & ML** at CBIT (GPA: 8.87/10)
+- 🔭 Currently pursuing **B.E. in AI & ML** at CBIT (GPA: 8.92/10)
 - 🛠️ Experienced with the **MERN stack**
 - 🔐 Passionate about **security, clean code, and scalable architecture**
 - 🤖 Building at the intersection of **AI/ML and web engineering**
